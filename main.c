@@ -1,6 +1,6 @@
 #include <stdio.h>
 
-int f(int aone, int btwo)
+int fsiki(int aone, int btwo)
 {
     if (btwo == 0 || btwo == aone) return 1;
     // もし入力された数値でbtwo＝0かaone=btwoがあれば1として送り返す
