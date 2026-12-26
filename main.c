@@ -12,6 +12,6 @@ int main(void)
 {
     int xn, yr;
     if (scanf("%d %d", &xn, &yr) != 2) return 0;
-    printf("%d\n", f(xn, yr));
+    printf("%d\n", fsiki(xn, yr));
     return 0;
 }
